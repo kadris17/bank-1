@@ -4,18 +4,16 @@
   <head>
     <meta charset="utf-8">
     <title>AR bank-1 testi</title>
-    <script src="https://cdn.jsdelivr.net/npm/aframe/dist/aframe.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/mind-ar/dist/mindar-image-aframe.prod.js"></script>
+    <script src="https://jsdelivr.net"></script>
+    <script src="https://jsdelivr.net"></script>
   </head>
   <body>
     <a-scene mindar-image="imageTargetSrc: targets.mind;">
-      <a-camera position="0 0 0"></a-camera>
+      <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+
       
-      <!--bank-1 sayfası tanıdığında simage_a1e60310.png görünsün -->
-      <a-entity mindar-image-target= 0"targetIndex: 0">
-      <a-image src="simage_a1e60310.png" position="0 0 0" width="1" height="1"></a-image>
-    <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
-       </a-entity>
+        <a-image src="simage_a1e60310.png" position="0 -0.14 0.05" width="0.25" height="0.17"></a-image>
+      
     </a-scene>
   </body>
 </html>
