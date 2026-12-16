@@ -2,17 +2,26 @@
 <html>
   <head>
     <meta charset="utf-8">
-    <title>AR bank-1 testi</title>
-    <script src="https://jsdelivr.net"></script>
-    <script src="https://jsdelivr.net"></script>
+    <title>AR Kitap Testi</title>
+    <script src="https://cdn.jsdelivr.net/npm/aframe/dist/aframe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mind-ar/dist/mindar-image-aframe.prod.js"></script>
   </head>
   <body>
     <a-scene mindar-image="imageTargetSrc: targets.mind;">
-      <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+      <a-camera position="0 0 0"></a-camera>
 
-      
-        <a-image src="simage_a1e60310.png" position="0 -0.14 0.05" width="0.25" height="0.25"></a-image>
-      
+      <!-- Kitap sayfası tanındığında Pumuckl görünsün -->
+      <a-entity mindar-image-target="targetIndex: 0">
+        <a-image src="simage_a1e60310.png" position="0 0 0" width="1" height="1">
+          <!-- Yukarı aşağı hafif hareket -->
+          <a-animation attribute="position" 
+                       dur="2000" 
+                       to="0 0.01 0" 
+                       direction="alternate" 
+                       repeat="indefinite">
+          </a-animation>
+        </a-image>
+      </a-entity>
     </a-scene>
   </body>
 </html>
