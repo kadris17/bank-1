@@ -1,19 +1,21 @@
+
 <!DOCTYPE html>
 <html>
   <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8">
+    <title>AR bank-1 testi</title>
     <script src="https://cdn.jsdelivr.net/npm/aframe/dist/aframe.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/mind-ar/dist/mindar-image-aframe.prod.js"></script>
   </head>
   <body>
     <a-scene mindar-image="imageTargetSrc: targets.mind;">
-      <a-assets>
-        <img id="kahve" src="./simage_a1e60310.png" />
-      </a-assets>
- <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
- <a-entity mindar-image-target="targetIndex: 0"
-        <a-image src="simage_a1e60310.png" position="0 -0.14 0.05" width="0.22" height="0.15"></a-image>
-      </a-entity>
+      <a-camera position="0 0 0"></a-camera>
+      
+      <!--bank-1 sayfası tanıdığında simage_a1e60310.png görünsün -->
+      <a-entity mindar-image-target= 0"targetIndex: 0">
+      <a-image src="simage_a1e60310.png" position="0 0 0" width="1" height="1"></a-image>
+    <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+       </a-entity>
     </a-scene>
   </body>
 </html>
